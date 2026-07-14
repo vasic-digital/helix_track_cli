@@ -1,0 +1,59 @@
+# ---- Go build artifacts ----
+/bin/
+/dist/
+/build/
+/out/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+*.o
+*.a
+# goreleaser output
+/dist/
+
+# ---- Go module / vendor / cache ----
+/vendor/
+go.work
+go.work.sum
+
+# ---- Coverage / profiling ----
+coverage.out
+coverage.txt
+*.cover
+*.prof
+cpu.prof
+mem.prof
+
+# ---- The single static binary this repo will produce ----
+/htcli
+/helix_track_cli
+
+# ---- Local config / secrets (NEVER commit) ----
+*.env
+.env
+.env.*
+!.env.example
+config.local.yaml
+*.token
+*.key
+*.pem
+secrets/
+
+# ---- Editor / IDE ----
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+*.orig
+*.rej
+.history/
+
+# ---- OS ----
+.DS_Store
+Thumbs.db
+desktop.ini
